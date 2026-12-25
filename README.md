@@ -1,16 +1,22 @@
-## Hi there 👋
+# Amr Saleh · عمرو صالح
 
-<!--
-**athar-smart-lecture/athar-smart-lecture** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**هندسة — سنة تالتة · إلكترونيات مدمجة وأنظمة تحكم · رسم هندسي**
 
-Here are some ideas to get you started:
+ببني أجهزة صغيرة كاملة: من الفكرة والدائرة، للكود، للتجميع، للتقرير اللي بيتسلّم.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## مشاريع
+
+| المشروع | إيه هو | التقنيات |
+|---|---|---|
+| [Smart Lecture](https://github.com/athar-smart-lecture/smart-lecture) | وحدة حضور وتحكم بكارت وبصمة، بتتصل بتليجرام من غير سيرفر | ESP32 · RFID · بصمة · ريلي · Telegram |
+| [Room Temp Control](https://github.com/athar-smart-lecture/room-temp-control) | تحكم آلي في درجة حرارة غرفة بسخان ومروحة وشاشة | Arduino Nano · DHT11 · ريلي · PWM |
+| [SWT-4](https://github.com/athar-smart-lecture/swt-4) | نظام مراقبة خزانات مياه وتحكم في الطلمبات عن بعد | ESP32 · LoRa · MQTT · Flutter |
+| [A2 Pen Plotter](https://github.com/athar-smart-lecture/plotter-a2) | بلوتر قلم لرسم اللوحات الهندسية مقاس A2 | GRBL · CNC Shield · GT2 · 3D printing |
+| [DAE221 Drawings](https://github.com/athar-smart-lecture/dae221-drawings) | ألبوم لوحات معمارية A2 (شغل مدفوع) | AutoCAD · DXF |
+
+## صفحة مشروع Smart Lecture
+https://athar-smart-lecture.github.io
+
+## تواصل
+- واتساب: +20 109 862 5097
+- الموقع الشخصي: (ضيفه لما يبقى موجود)
