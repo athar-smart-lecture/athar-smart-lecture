@@ -12,7 +12,6 @@
 | [Room Temp Control](https://github.com/athar-smart-lecture/room-temp-control) | تحكم آلي في درجة حرارة غرفة بسخان ومروحة وشاشة | Arduino Nano · DHT11 · ريلي · PWM |
 | [SWT-4](https://github.com/athar-smart-lecture/swt-4) | نظام مراقبة خزانات مياه وتحكم في الطلمبات عن بعد | ESP32 · LoRa · MQTT · Flutter |
 | [A2 Pen Plotter](https://github.com/athar-smart-lecture/plotter-a2) | بلوتر قلم لرسم اللوحات الهندسية مقاس A2 | GRBL · CNC Shield · GT2 · 3D printing |
-| [DAE221 Drawings](https://github.com/athar-smart-lecture/dae221-drawings) | ألبوم لوحات معمارية A2 (شغل مدفوع) | AutoCAD · DXF |
 
 ## صفحة مشروع Smart Lecture
 https://athar-smart-lecture.github.io
